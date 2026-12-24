@@ -1,0 +1,47 @@
+{
+  "name": "ats-check",
+  "version": "0.1.0",
+  "description": "Shows what a resume PDF looks like to the software that reads it, and flags what breaks: missing text, ligatures, columns, reading order.",
+  "keywords": [
+    "resume",
+    "cv",
+    "ats",
+    "applicant-tracking-system",
+    "pdf",
+    "text-extraction",
+    "latex",
+    "ligatures",
+    "cli"
+  ],
+  "homepage": "https://github.com/chuck0605/ats-check#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chuck0605/ats-check.git"
+  },
+  "bugs": {
+    "url": "https://github.com/chuck0605/ats-check/issues"
+  },
+  "license": "MIT",
+  "type": "module",
+  "exports": "./src/index.js",
+  "bin": {
+    "ats-check": "bin/ats-check.js"
+  },
+  "files": [
+    "bin",
+    "src"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test",
+    "fixtures": "node scripts/build-fixtures.mjs"
+  },
+  "dependencies": {
+    "unpdf": "^3.1.0"
+  },
+  "devDependencies": {
+    "pdf-lib": "^1.17.1"
+  }
+}

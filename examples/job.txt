@@ -1,0 +1,19 @@
+Manufacturing Engineering Intern
+
+About the role
+You will support our production floor by designing fixtures, improving setup time, and documenting
+processes. You will work with manufacturing engineers and machinists every day.
+
+Responsibilities
+- Design fixtures and tooling in SolidWorks
+- Create drawings with GD&T and release them through our PDM system
+- Run time studies and reduce setup time on CNC machines
+- Support root cause analysis using 5 Why and fishbone diagrams
+- Write work instructions for operators
+
+Qualifications
+- Pursuing a degree in Mechanical Engineering or Manufacturing Engineering
+- Experience with SolidWorks; AutoCAD is a plus
+- Familiarity with GD&T, CNC machines, and lean manufacturing
+- Python or Excel for data analysis
+- Strong communication skills
