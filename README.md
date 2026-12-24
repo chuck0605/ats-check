@@ -177,6 +177,15 @@ Each check has `id`, `title`, `status` (`pass`, `info`, `warn`, or `fail`), `sum
 - Section headings and dates are recognized in English only.
 - It reads PDFs. Convert a Word file to PDF first.
 
+## Other tools
+
+You may not need this one.
+
+- [Reactive Resume](https://docs.rxresu.me/guides/using-the-ats-checker) has an ATS checker that runs in the browser and shows the text a parser gets out of your PDF.
+- `pdftotext -layout resume.pdf -`, from Poppler, prints a PDF's text with nothing to install beyond Poppler itself.
+
+`ats-check` is for when you want the cause named and the fix spelled out, both readings of the file side by side, or a check that can fail a build.
+
 ## How it works
 
 Text extraction uses [unpdf](https://github.com/unjs/unpdf), which wraps Mozilla's [PDF.js](https://mozilla.github.io/pdf.js/). `ats-check` asks it for every run of text with its position and its place in the file's own order, with character clean-up turned off so that ligatures and odd characters stay visible. Everything after that is geometry: grouping runs into lines, looking for a vertical strip that no text crosses, and comparing stored order with position. The code is in [`src/layout.js`](src/layout.js) and [`src/checks.js`](src/checks.js).
